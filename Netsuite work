@@ -1,1 +1,2 @@
 
+CASE WHEN LOWER({companyname}) IN ('customer a', 'customer b', 'customer c') THEN 1 ELSE 0 END
